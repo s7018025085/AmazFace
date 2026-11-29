@@ -1,0 +1,194 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "d355m",
+  "name": "D355M",
+  "category": "hands",
+  "description": "строгие белые стрелки секундная красная",
+  "tags": [
+   "белые"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T06:28:54.562Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_hour_001",
+   "defId": "time_pointer_hour",
+   "name": "Часовая стрелка · Оранжевый циферблат и стрелки 众鑫-hour-hand",
+   "x": 208,
+   "y": 62,
+   "w": 64,
+   "h": 236,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 32,
+    "pos_y": 178,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_575",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  },
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_minute_001",
+   "defId": "time_pointer_minute",
+   "name": "Минутная стрелка · Оранжевый циферблат и стрелки 众鑫-minute-hand",
+   "x": 213,
+   "y": 25,
+   "w": 54,
+   "h": 280,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 27,
+    "pos_y": 215,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_623",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  },
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_second_001",
+   "defId": "time_pointer_second",
+   "name": "Секундная стрелка · Оранжевый циферблат и стрелки отдельно-second-hand",
+   "x": 209,
+   "y": 5,
+   "w": 62,
+   "h": 350,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 31,
+    "pos_y": 235,
+    "motion": "SMOOTH",
+    "smooth_fps": 23,
+    "smooth_step_deg": 0,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_290",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_623",
+   "name": "Оранжевый",
+   "width": 54,
+   "height": 280,
+   "format": "PNG",
+   "size": 8278,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 27,
+    "pos_y": 215
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/01-oranzhevyy.png"
+  },
+  {
+   "id": "asset_575",
+   "name": "Оранжевый циферблат",
+   "width": 64,
+   "height": 236,
+   "format": "PNG",
+   "size": 6987,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 32,
+    "pos_y": 178
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 4,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/02-oranzhevyy-ciferblat.png"
+  },
+  {
+   "id": "asset_290",
+   "name": "Оранжевый циферблат и ",
+   "width": 62,
+   "height": 350,
+   "format": "PNG",
+   "size": 5772,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 31,
+    "pos_y": 235,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 9,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/03-oranzhevyy-ciferblat-i.png"
+  }
+ ],
+ "fonts": []
+}
