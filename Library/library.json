@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T06:16:39.530Z",
+ "updatedAt": "2026-11-29T06:20:43.842Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -107,6 +107,24 @@
    "thumbnail": "components/widgets/battery01/preview.png",
    "package": "components/widgets/battery01/component.json",
    "updatedAt": "2026-11-29T06:16:39.530Z"
+  },
+  {
+   "id": "shagi",
+   "name": "шаги",
+   "category": "icons",
+   "description": "иконка шаги",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "коричневая"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/icons/shagi/preview.png",
+   "package": "components/icons/shagi/component.json",
+   "updatedAt": "2026-11-29T06:20:43.842Z"
   }
  ]
 }
