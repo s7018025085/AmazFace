@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T06:00:27.558Z",
+ "updatedAt": "2026-11-29T06:11:56.750Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -71,6 +71,24 @@
    "thumbnail": "components/fonts/pimact/preview.png",
    "package": "components/fonts/pimact/component.json",
    "updatedAt": "2026-11-29T06:00:27.558Z"
+  },
+  {
+   "id": "expidition",
+   "name": "Expidition",
+   "category": "weather",
+   "description": "погода в коричневых тонах",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "коричневая"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/weather/expidition/preview.png",
+   "package": "components/weather/expidition/component.json",
+   "updatedAt": "2026-11-29T06:11:56.750Z"
   }
  ]
 }
