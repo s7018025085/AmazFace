@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T07:14:19.181Z",
+ "updatedAt": "2026-11-29T07:29:18.135Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -148,11 +148,11 @@
    "id": "fonarik",
    "name": "фонарик",
    "category": "icons",
-   "description": "иконка фонарика",
-   "author": "ProgerMadi",
-   "version": "1",
+   "description": "серый фонарик",
+   "author": "Progermadi",
+   "version": "2",
    "tags": [
-    "коричневый"
+    "серый"
    ],
    "compatibility": {
     "device": "amazfit_balance_2",
@@ -160,7 +160,7 @@
    },
    "thumbnail": "components/icons/fonarik/preview.png",
    "package": "components/icons/fonarik/component.json",
-   "updatedAt": "2026-11-29T06:22:32.990Z"
+   "updatedAt": "2026-11-29T07:29:18.135Z"
   },
   {
    "id": "nastroyki",
