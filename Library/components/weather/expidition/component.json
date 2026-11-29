@@ -1,0 +1,360 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "expidition",
+  "name": "Expidition",
+  "category": "weather",
+  "description": "погода в коричневых тонах",
+  "tags": [
+   "коричневая"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T06:11:15.462Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "weather_icon_001",
+   "defId": "weather_icon",
+   "name": "Значок погоды",
+   "x": 62,
+   "y": 309,
+   "w": 64,
+   "h": 64,
+   "props": {
+    "src": "sunny",
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": [
+    {
+     "id": "tap_001",
+     "name": "Тап-зона 1",
+     "x": -20,
+     "y": 0,
+     "w": 90,
+     "h": 90,
+     "visible": true,
+     "locked": false,
+     "props": {
+      "tap_action": "METRIC",
+      "tap_metric": "WEATHER",
+      "tap_app_id": 0,
+      "tap_app_url": "pages/index",
+      "tap_flash_bright": true
+     }
+    }
+   ]
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_3d199c5dd71e4b1d98da76ca398851e2",
+   "name": "weather_0_cloudy",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8790,
+   "weatherIcon": "cloudy",
+   "file": "assets/01-weather-0-cloudy.png"
+  },
+  {
+   "id": "asset_a541f59c5d164c5f8d8bab6fd2535b09",
+   "name": "weather_1_showers",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 7350,
+   "weatherIcon": "showers",
+   "file": "assets/02-weather-1-showers.png"
+  },
+  {
+   "id": "asset_e12a77c271044d6f953cbbf338dc3bce",
+   "name": "weather_2_snow_showers",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 7896,
+   "weatherIcon": "snow_showers",
+   "file": "assets/03-weather-2-snow-showers.png"
+  },
+  {
+   "id": "asset_68f9fdeae4e94cb0afcf70594ee3741b",
+   "name": "weather_3_sunny",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8772,
+   "weatherIcon": "sunny",
+   "file": "assets/04-weather-3-sunny.png"
+  },
+  {
+   "id": "asset_04700ade0e1c4df5864c974bec5f5b5a",
+   "name": "weather_4_overcast",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 7008,
+   "weatherIcon": "overcast",
+   "file": "assets/05-weather-4-overcast.png"
+  },
+  {
+   "id": "asset_b4cf3ac377ea4b3a9cfeb090dcd269cb",
+   "name": "weather_5_light_rain",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 7242,
+   "weatherIcon": "light_rain",
+   "file": "assets/06-weather-5-light-rain.png"
+  },
+  {
+   "id": "asset_38847dd494114c7a8ab5e525cac9628a",
+   "name": "weather_6_light_snow",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 7743,
+   "weatherIcon": "light_snow",
+   "file": "assets/07-weather-6-light-snow.png"
+  },
+  {
+   "id": "asset_359012cd93c048eaaa3fdefc7c065ac5",
+   "name": "weather_7_moderate_rain",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 7851,
+   "weatherIcon": "moderate_rain",
+   "file": "assets/08-weather-7-moderate-rain.png"
+  },
+  {
+   "id": "asset_23ba734fb4964e0aa68a03a441bd33b8",
+   "name": "weather_8_moderate_snow",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8184,
+   "weatherIcon": "moderate_snow",
+   "file": "assets/09-weather-8-moderate-snow.png"
+  },
+  {
+   "id": "asset_0265595e93be4696bcbc0a9cb70dadcf",
+   "name": "weather_9_heavy_snow",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8106,
+   "weatherIcon": "heavy_snow",
+   "file": "assets/10-weather-9-heavy-snow.png"
+  },
+  {
+   "id": "asset_7371a366bfca43e894e1f831968b515e",
+   "name": "weather_10_heavy_rain",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8133,
+   "weatherIcon": "heavy_rain",
+   "file": "assets/11-weather-10-heavy-rain.png"
+  },
+  {
+   "id": "asset_77d17d97ad3a4c588ae423ffc26e86c0",
+   "name": "weather_11_sandstorm",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8598,
+   "weatherIcon": "sandstorm",
+   "file": "assets/12-weather-11-sandstorm.png"
+  },
+  {
+   "id": "asset_3655b7bc85d04222bb9888f14ef7ad7b",
+   "name": "weather_12_rain_snow",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8253,
+   "weatherIcon": "rain_snow",
+   "file": "assets/13-weather-12-rain-snow.png"
+  },
+  {
+   "id": "asset_67b1c69c4a954ce0892f11b6324e28b1",
+   "name": "weather_13_fog",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8379,
+   "weatherIcon": "fog",
+   "file": "assets/14-weather-13-fog.png"
+  },
+  {
+   "id": "asset_57b689bc8d584fcb9fb5e44aae49d3e8",
+   "name": "weather_14_hazy",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 7986,
+   "weatherIcon": "hazy",
+   "file": "assets/15-weather-14-hazy.png"
+  },
+  {
+   "id": "asset_a818c451209749cc952ca8e341f5a3a2",
+   "name": "weather_15_thunderstorm",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 7701,
+   "weatherIcon": "thunderstorm",
+   "file": "assets/16-weather-15-thunderstorm.png"
+  },
+  {
+   "id": "asset_6c0fb5ad49774e4fb4178928988c8259",
+   "name": "weather_16_snowstorm",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8931,
+   "weatherIcon": "snowstorm",
+   "file": "assets/17-weather-16-snowstorm.png"
+  },
+  {
+   "id": "asset_edb5c3641bf842f3ba4f7af751245b6c",
+   "name": "weather_17_floating_dust",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8361,
+   "weatherIcon": "floating_dust",
+   "file": "assets/18-weather-17-floating-dust.png"
+  },
+  {
+   "id": "asset_3d643012fc6b42f38eb5bc1a225a140c",
+   "name": "weather_18_very_heavy_rainstorm",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8811,
+   "weatherIcon": "very_heavy_rainstorm",
+   "file": "assets/19-weather-18-very-heavy-rainstorm.png"
+  },
+  {
+   "id": "asset_6ee879a5f17748fabd677c64d1981ccc",
+   "name": "weather_19_rain_hail",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8220,
+   "weatherIcon": "rain_hail",
+   "file": "assets/20-weather-19-rain-hail.png"
+  },
+  {
+   "id": "asset_e63d72afd1eb4ea9a74f9c7919dee1c3",
+   "name": "weather_20_thunderstorm_hail",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8598,
+   "weatherIcon": "thunderstorm_hail",
+   "file": "assets/21-weather-20-thunderstorm-hail.png"
+  },
+  {
+   "id": "asset_179688e10ec444f9b0170221c984b8c1",
+   "name": "weather_21_heavy_rainstorm",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 9549,
+   "weatherIcon": "heavy_rainstorm",
+   "file": "assets/22-weather-21-heavy-rainstorm.png"
+  },
+  {
+   "id": "asset_aa69644da55b47e3b94e021ea0bb7920",
+   "name": "weather_22_dust",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8418,
+   "weatherIcon": "dust",
+   "file": "assets/23-weather-22-dust.png"
+  },
+  {
+   "id": "asset_32d4872b86cc40dba0a7ab2e17c598db",
+   "name": "weather_23_heavy_sandstorm",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8190,
+   "weatherIcon": "heavy_sandstorm",
+   "file": "assets/24-weather-23-heavy-sandstorm.png"
+  },
+  {
+   "id": "asset_05e02f23ed3549b0bde4891610dfa72d",
+   "name": "weather_24_rainstorm",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 8667,
+   "weatherIcon": "rainstorm",
+   "file": "assets/25-weather-24-rainstorm.png"
+  },
+  {
+   "id": "asset_45d10186639840829e90348dd138430f",
+   "name": "weather_25_unknown",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 6444,
+   "weatherIcon": "unknown",
+   "file": "assets/26-weather-25-unknown.png"
+  },
+  {
+   "id": "asset_b6275978f998430aa33cf370deed8703",
+   "name": "weather_26_cloudy_night",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 6885,
+   "weatherIcon": "cloudy_night",
+   "file": "assets/27-weather-26-cloudy-night.png"
+  },
+  {
+   "id": "asset_ab3dec5167cc4b64b1282b950d0705cf",
+   "name": "weather_27_showers_night",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 6531,
+   "weatherIcon": "showers_night",
+   "file": "assets/28-weather-27-showers-night.png"
+  },
+  {
+   "id": "asset_a1c1ebbaba1d4b9aaf017a6be6851cbc",
+   "name": "weather_28_sunny_night",
+   "width": 61,
+   "height": 60,
+   "format": "PNG",
+   "size": 6624,
+   "weatherIcon": "sunny_night",
+   "file": "assets/29-weather-28-sunny-night.png"
+  }
+ ],
+ "fonts": []
+}
