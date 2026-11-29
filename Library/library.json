@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T06:22:52.838Z",
+ "updatedAt": "2026-11-29T06:29:45.391Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -179,6 +179,24 @@
    "thumbnail": "components/icons/nastroyki/preview.png",
    "package": "components/icons/nastroyki/component.json",
    "updatedAt": "2026-11-29T06:22:52.838Z"
+  },
+  {
+   "id": "d355m",
+   "name": "D355M",
+   "category": "hands",
+   "description": "строгие белые стрелки секундная красная",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "белые"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/hands/d355m/preview.png",
+   "package": "components/hands/d355m/component.json",
+   "updatedAt": "2026-11-29T06:29:45.391Z"
   }
  ]
 }
