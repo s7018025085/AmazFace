@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T05:48:21.925Z",
+ "updatedAt": "2026-11-29T05:59:09.240Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -35,6 +35,24 @@
    "thumbnail": "components/fonts/contra-arcade-digits/preview.png",
    "package": "components/fonts/contra-arcade-digits/component.json",
    "updatedAt": "2026-11-29T05:48:21.925Z"
+  },
+  {
+   "id": "muhor",
+   "name": "muhor",
+   "category": "fonts",
+   "description": "высокий шрифт",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "высокий"
+   ],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/muhor/preview.png",
+   "package": "components/fonts/muhor/component.json",
+   "updatedAt": "2026-11-29T05:59:09.240Z"
   }
  ]
 }
