@@ -6,12 +6,14 @@
   "name": "заряд батареи",
   "category": "batteries",
   "description": "заряд батареи без суффиксов",
-  "tags": [],
+  "tags": [
+   "батарея"
+  ],
   "author": "ProgerMadi",
   "preview": null,
   "interactivePreview": null,
   "createdAt": "2026-11-29T05:05:06.630Z",
-  "version": "1"
+  "version": "2"
  },
  "compatibility": {
   "device": "amazfit_balance_2",
