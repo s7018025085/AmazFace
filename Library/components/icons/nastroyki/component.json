@@ -1,0 +1,79 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "nastroyki",
+  "name": "настройки",
+  "category": "icons",
+  "description": "иконка настройки",
+  "tags": [
+   "коричневый"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T06:22:16.111Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "image_002",
+   "defId": "image",
+   "name": "Изображение",
+   "x": 91,
+   "y": 404,
+   "w": 50,
+   "h": 50,
+   "props": {
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "src": "asset_e09c07d2da134368a66970221cb96d08"
+   },
+   "tapZones": [
+    {
+     "id": "tap_001",
+     "name": "Тап-зона 1",
+     "x": -20,
+     "y": 0,
+     "w": 70,
+     "h": 70,
+     "visible": true,
+     "locked": false,
+     "props": {
+      "tap_action": "SETTINGS",
+      "tap_metric": "STATUS",
+      "tap_app_id": 0,
+      "tap_app_url": "pages/index",
+      "tap_flash_bright": true
+     }
+    }
+   ]
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_e09c07d2da134368a66970221cb96d08",
+   "name": "09_settings",
+   "width": 512,
+   "height": 512,
+   "format": "PNG",
+   "size": 205257,
+   "file": "assets/01-09-settings.png"
+  }
+ ],
+ "fonts": []
+}
