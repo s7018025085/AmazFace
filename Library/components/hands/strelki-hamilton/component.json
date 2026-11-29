@@ -1,0 +1,174 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "strelki-hamilton",
+  "name": "стрелки хамильтон",
+  "category": "hands",
+  "description": "злотистые стрелки с циферблата хамильтон",
+  "tags": [
+   "золотистые металл"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T06:44:37.280Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_hour_007",
+   "defId": "time_pointer_hour",
+   "name": "Часовая стрелка · IMG_1915-hour-hand",
+   "x": 208,
+   "y": 70,
+   "w": 64,
+   "h": 220,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 35,
+    "pos_y": 150,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_406",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  },
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_minute_005",
+   "defId": "time_pointer_minute",
+   "name": "Минутная стрелка · min-minute-hand",
+   "x": 198,
+   "y": 40,
+   "w": 108,
+   "h": 286,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 53,
+    "pos_y": 197,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_701",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  },
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_second_005",
+   "defId": "time_pointer_second",
+   "name": "Секундная стрелка · IMG_1915-second-hand-second-hand",
+   "x": 214,
+   "y": -11,
+   "w": 52,
+   "h": 342,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 26,
+    "pos_y": 251,
+    "motion": "SMOOTH",
+    "smooth_fps": 20,
+    "smooth_step_deg": 0,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_140",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_406",
+   "name": "hand",
+   "width": 64,
+   "height": 220,
+   "format": "PNG",
+   "size": 13537,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 32,
+    "pos_y": 170
+   },
+   "file": "assets/01-hand.png"
+  },
+  {
+   "id": "asset_701",
+   "name": "min-minute-hand",
+   "width": 106,
+   "height": 274,
+   "format": "PNG",
+   "size": 14362,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 53,
+    "pos_y": 212
+   },
+   "file": "assets/02-min-minute-hand.png"
+  },
+  {
+   "id": "asset_140",
+   "name": "IMG_1915-second-hand-second-hand",
+   "width": 52,
+   "height": 342,
+   "format": "PNG",
+   "size": 8541,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 14,
+    "pos_y": 225,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 118,
+    "distance": 12,
+    "blur": 2,
+    "spread": 0,
+    "opacity": 72,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/03-img-1915-second-hand-second-hand.png"
+  }
+ ],
+ "fonts": []
+}
