@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T05:43:57.887Z",
+ "updatedAt": "2026-11-29T05:48:21.925Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -19,6 +19,22 @@
    "thumbnail": "components/batteries/zaryad-batarei/preview.png",
    "package": "components/batteries/zaryad-batarei/component.json",
    "updatedAt": "2026-11-29T05:43:57.887Z"
+  },
+  {
+   "id": "contra-arcade-digits",
+   "name": "Contra_Arcade_Digits",
+   "category": "fonts",
+   "description": "Цифровой шрифт из циферблата Contra",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/contra-arcade-digits/preview.png",
+   "package": "components/fonts/contra-arcade-digits/component.json",
+   "updatedAt": "2026-11-29T05:48:21.925Z"
   }
  ]
 }
