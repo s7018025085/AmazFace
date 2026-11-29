@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T06:34:40.515Z",
+ "updatedAt": "2026-11-29T06:36:33.440Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -197,6 +197,24 @@
    "thumbnail": "components/hands/d355m/preview.png",
    "package": "components/hands/d355m/component.json",
    "updatedAt": "2026-11-29T06:34:40.515Z"
+  },
+  {
+   "id": "dni-nedeli",
+   "name": "дни недели",
+   "category": "weekdays",
+   "description": "дни недели с индикатором подчеркивание",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "строгие"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/weekdays/dni-nedeli/preview.png",
+   "package": "components/weekdays/dni-nedeli/component.json",
+   "updatedAt": "2026-11-29T06:36:33.440Z"
   }
  ]
 }
