@@ -1,0 +1,969 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "nabor-9-strelok",
+  "name": "Набор 9 стрелок",
+  "category": "hands",
+  "description": "Набор из 9 стрелок",
+  "tags": [
+   "набор"
+  ],
+  "author": "Progermadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T11:37:09.646Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "hand_set_001",
+   "defId": "hand_set",
+   "name": "Набор стрелок",
+   "x": 0,
+   "y": 0,
+   "w": 480,
+   "h": 480,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "second_enabled": true,
+    "alpha": 100,
+    "remember": true,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "main": "hs_1",
+    "sets": [
+     {
+      "id": "hs_1",
+      "name": "Polyot",
+      "hour": {
+       "path": "asset_f9387b19c87449bd906623b199d66fe4",
+       "cover_path": "",
+       "pos_x": 32,
+       "pos_y": 180
+      },
+      "minute": {
+       "path": "asset_4397925ced6a45a4a4ffaf80958c4bfc",
+       "cover_path": "",
+       "pos_x": 28,
+       "pos_y": 234
+      },
+      "second": {
+       "path": "asset_4dcc0fd5ecd148d28ba7ea1d3b9df9e4",
+       "cover_path": "",
+       "pos_x": 26,
+       "pos_y": 240,
+       "motion": "SMOOTH"
+      }
+     },
+     {
+      "id": "hs_2",
+      "name": "Raketa",
+      "hour": {
+       "path": "asset_68e5dc07b0684934b05c92745e368cfa",
+       "cover_path": "",
+       "pos_x": 32,
+       "pos_y": 172
+      },
+      "minute": {
+       "path": "asset_0655e7650f624cd0b4907d08a74cdf58",
+       "cover_path": "",
+       "pos_x": 28,
+       "pos_y": 241
+      },
+      "second": {
+       "path": "asset_fb55318085c645019ec2c778374c4fde",
+       "cover_path": "",
+       "pos_x": 27,
+       "pos_y": 249,
+       "motion": "SMOOTH"
+      }
+     },
+     {
+      "id": "hs_3",
+      "name": "Vostok",
+      "hour": {
+       "path": "asset_ad3e6bf4d24640cb9c13cec9e29949d7",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 182
+      },
+      "minute": {
+       "path": "asset_618fbc8556f8479fb22d1a3c4faf0e6e",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 249
+      },
+      "second": {
+       "path": "asset_dfe34fb219ee4874a4897d60f62ac122",
+       "cover_path": "",
+       "pos_x": 27,
+       "pos_y": 246,
+       "motion": "SMOOTH"
+      }
+     },
+     {
+      "id": "hs_4",
+      "name": "Slava",
+      "hour": {
+       "path": "asset_b18036be866e43eaa0a76bf745fcbbf8",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 190
+      },
+      "minute": {
+       "path": "asset_4728df9a1dcb4879bb295e5049ee9364",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 252
+      },
+      "second": {
+       "path": "asset_f6f415acf4954414925e83e74dd647cd",
+       "cover_path": "",
+       "pos_x": 28,
+       "pos_y": 248,
+       "motion": "SMOOTH"
+      }
+     },
+     {
+      "id": "hs_5",
+      "name": "Luch",
+      "hour": {
+       "path": "asset_c22591af347445f19c212613a2b606de",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 192
+      },
+      "minute": {
+       "path": "asset_0d68740cf44b4b2eb597147c42f5441f",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 230
+      },
+      "second": {
+       "path": "asset_41ee9506981d482db0a5183594412afb",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 250,
+       "motion": "SMOOTH"
+      }
+     },
+     {
+      "id": "hs_6",
+      "name": "Zarya",
+      "hour": {
+       "path": "asset_d3fd9a0a42534394a45bbc61364618e8",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 176
+      },
+      "minute": {
+       "path": "asset_0d788897808341fbad0fc3558d51e34a",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 239
+      },
+      "second": {
+       "path": "asset_84e749b33a2446838d13cb531d5cf3f5",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 250,
+       "motion": "SMOOTH"
+      }
+     },
+     {
+      "id": "hs_7",
+      "name": "Набор 7",
+      "hour": {
+       "path": "asset_a957e2858fb14ef09de1808a188b39e9",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 172
+      },
+      "minute": {
+       "path": "asset_7fd0fabfee414009babaabf6d9ecc597",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 236
+      },
+      "second": {
+       "path": "asset_84b146a3306b4af59ee0c0cfeff439ad",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 253,
+       "motion": "TICK"
+      }
+     },
+     {
+      "id": "hs_8",
+      "name": "Набор 8",
+      "hour": {
+       "path": "asset_111650bdeb554b769ca79cd9fc460f15",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 168
+      },
+      "minute": {
+       "path": "asset_cd29209612f841e0ab2556a5cbc9eb4a",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 232
+      },
+      "second": {
+       "path": "asset_dc4753ea42a249ac9c615ac48fcedc77",
+       "cover_path": "",
+       "pos_x": 26,
+       "pos_y": 245,
+       "motion": "SMOOTH"
+      }
+     },
+     {
+      "id": "hs_9",
+      "name": "Komando",
+      "hour": {
+       "path": "asset_92b0637c1be74ba78e4970fdce29fac0",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 176
+      },
+      "minute": {
+       "path": "asset_075a645d1812423385c4f29cfa8258ec",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 235
+      },
+      "second": {
+       "path": "asset_46591d94fcb3412aa24508a09f27826a",
+       "cover_path": "",
+       "pos_x": null,
+       "pos_y": 240,
+       "motion": "TICK"
+      }
+     }
+    ]
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_f9387b19c87449bd906623b199d66fe4",
+   "name": "01_Polyot-edited",
+   "width": 66,
+   "height": 220,
+   "format": "PNG",
+   "size": 12036,
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/01-01-polyot-edited.png"
+  },
+  {
+   "id": "asset_4397925ced6a45a4a4ffaf80958c4bfc",
+   "name": "01_Polyot-minute-hand",
+   "width": 60,
+   "height": 289,
+   "format": "PNG",
+   "size": 13136,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 30,
+    "pos_y": 234
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/02-01-polyot-minute-hand.png"
+  },
+  {
+   "id": "asset_4dcc0fd5ecd148d28ba7ea1d3b9df9e4",
+   "name": "01_Polyot-second-hand",
+   "width": 54,
+   "height": 315,
+   "format": "PNG",
+   "size": 7177,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 27,
+    "pos_y": 240,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/03-01-polyot-second-hand.png"
+  },
+  {
+   "id": "asset_68e5dc07b0684934b05c92745e368cfa",
+   "name": "02_Raketa-hour-hand",
+   "width": 66,
+   "height": 220,
+   "format": "PNG",
+   "size": 11437,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 33,
+    "pos_y": 170
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/04-02-raketa-hour-hand.png"
+  },
+  {
+   "id": "asset_0655e7650f624cd0b4907d08a74cdf58",
+   "name": "02_Raketa-minute-hand",
+   "width": 60,
+   "height": 296,
+   "format": "PNG",
+   "size": 13695,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 30,
+    "pos_y": 241
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/05-02-raketa-minute-hand.png"
+  },
+  {
+   "id": "asset_fb55318085c645019ec2c778374c4fde",
+   "name": "02_Raketa-second-hand-second-hand",
+   "width": 54,
+   "height": 302,
+   "format": "PNG",
+   "size": 7430,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 27,
+    "pos_y": 226,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/06-02-raketa-second-hand-second-hand.png"
+  },
+  {
+   "id": "asset_ad3e6bf4d24640cb9c13cec9e29949d7",
+   "name": "03_Vostok-hour-hand",
+   "width": 66,
+   "height": 220,
+   "format": "PNG",
+   "size": 13010,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 33,
+    "pos_y": 170
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/07-03-vostok-hour-hand.png"
+  },
+  {
+   "id": "asset_618fbc8556f8479fb22d1a3c4faf0e6e",
+   "name": "03_Vostok-minute-hand",
+   "width": 60,
+   "height": 280,
+   "format": "PNG",
+   "size": 14327,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 30,
+    "pos_y": 215
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/08-03-vostok-minute-hand.png"
+  },
+  {
+   "id": "asset_dfe34fb219ee4874a4897d60f62ac122",
+   "name": "03_Vostok-second-hand-second-hand-second-hand",
+   "width": 54,
+   "height": 320,
+   "format": "PNG",
+   "size": 6644,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 27,
+    "pos_y": 245,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/09-03-vostok-second-hand-second-hand-second-hand.png"
+  },
+  {
+   "id": "asset_b18036be866e43eaa0a76bf745fcbbf8",
+   "name": "04_Slava-hour-hand",
+   "width": 66,
+   "height": 224,
+   "format": "PNG",
+   "size": 14556,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 33,
+    "pos_y": 172
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/10-04-slava-hour-hand.png"
+  },
+  {
+   "id": "asset_4728df9a1dcb4879bb295e5049ee9364",
+   "name": "04_Slava-minute-hand",
+   "width": 58,
+   "height": 280,
+   "format": "PNG",
+   "size": 12674,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 29,
+    "pos_y": 215
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/11-04-slava-minute-hand.png"
+  },
+  {
+   "id": "asset_f6f415acf4954414925e83e74dd647cd",
+   "name": "04_Slava-second-hand",
+   "width": 56,
+   "height": 324,
+   "format": "PNG",
+   "size": 8204,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 28,
+    "pos_y": 249,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/12-04-slava-second-hand.png"
+  },
+  {
+   "id": "asset_0d68740cf44b4b2eb597147c42f5441f",
+   "name": "05_Luch-minute-hand",
+   "width": 54,
+   "height": 287,
+   "format": "PNG",
+   "size": 9629,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 27,
+    "pos_y": 232
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/13-05-luch-minute-hand.png"
+  },
+  {
+   "id": "asset_c22591af347445f19c212613a2b606de",
+   "name": "05_Luch-hour-hand-hour-hand",
+   "width": 64,
+   "height": 226,
+   "format": "PNG",
+   "size": 12954,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 32,
+    "pos_y": 173
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/14-05-luch-hour-hand-hour-hand.png"
+  },
+  {
+   "id": "asset_41ee9506981d482db0a5183594412afb",
+   "name": "05_Luch-second-hand",
+   "width": 50,
+   "height": 325,
+   "format": "PNG",
+   "size": 6992,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 25,
+    "pos_y": 250,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/15-05-luch-second-hand.png"
+  },
+  {
+   "id": "asset_d3fd9a0a42534394a45bbc61364618e8",
+   "name": "06_Zarya-hour-hand",
+   "width": 66,
+   "height": 220,
+   "format": "PNG",
+   "size": 11440,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 33,
+    "pos_y": 170
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/16-06-zarya-hour-hand.png"
+  },
+  {
+   "id": "asset_0d788897808341fbad0fc3558d51e34a",
+   "name": "06_Zarya-minute-hand",
+   "width": 60,
+   "height": 268,
+   "format": "PNG",
+   "size": 13503,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 30,
+    "pos_y": 209
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/17-06-zarya-minute-hand.png"
+  },
+  {
+   "id": "asset_84e749b33a2446838d13cb531d5cf3f5",
+   "name": "06_Zarya-second-hand",
+   "width": 54,
+   "height": 324,
+   "format": "PNG",
+   "size": 8043,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 27,
+    "pos_y": 249,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/18-06-zarya-second-hand.png"
+  },
+  {
+   "id": "asset_a957e2858fb14ef09de1808a188b39e9",
+   "name": "07_Pobeda-hour-hand",
+   "width": 66,
+   "height": 220,
+   "format": "PNG",
+   "size": 11299,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 33,
+    "pos_y": 170
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/19-07-pobeda-hour-hand.png"
+  },
+  {
+   "id": "asset_7fd0fabfee414009babaabf6d9ecc597",
+   "name": "07_Pobeda-minute-hand",
+   "width": 56,
+   "height": 291,
+   "format": "PNG",
+   "size": 11525,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 28,
+    "pos_y": 236
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/20-07-pobeda-minute-hand.png"
+  },
+  {
+   "id": "asset_84b146a3306b4af59ee0c0cfeff439ad",
+   "name": "07_Pobeda-second-hand",
+   "width": 54,
+   "height": 328,
+   "format": "PNG",
+   "size": 7244,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 27,
+    "pos_y": 253,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/21-07-pobeda-second-hand.png"
+  },
+  {
+   "id": "asset_111650bdeb554b769ca79cd9fc460f15",
+   "name": "08_Shturmanskie-hour-hand",
+   "width": 66,
+   "height": 220,
+   "format": "PNG",
+   "size": 11539,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 33,
+    "pos_y": 170
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/22-08-shturmanskie-hour-hand.png"
+  },
+  {
+   "id": "asset_cd29209612f841e0ab2556a5cbc9eb4a",
+   "name": "08_Shturmanskie-minute-hand",
+   "width": 60,
+   "height": 293,
+   "format": "PNG",
+   "size": 12667,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 30,
+    "pos_y": 238
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/23-08-shturmanskie-minute-hand.png"
+  },
+  {
+   "id": "asset_dc4753ea42a249ac9c615ac48fcedc77",
+   "name": "08_Shturmanskie-second-hand",
+   "width": 54,
+   "height": 321,
+   "format": "PNG",
+   "size": 7006,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 27,
+    "pos_y": 246,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/24-08-shturmanskie-second-hand.png"
+  },
+  {
+   "id": "asset_92b0637c1be74ba78e4970fdce29fac0",
+   "name": "09_Komandirskie-hour-hand",
+   "width": 66,
+   "height": 220,
+   "format": "PNG",
+   "size": 12008,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 33,
+    "pos_y": 170
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/25-09-komandirskie-hour-hand.png"
+  },
+  {
+   "id": "asset_075a645d1812423385c4f29cfa8258ec",
+   "name": "09_Komandirskie-minute-hand",
+   "width": 60,
+   "height": 291,
+   "format": "PNG",
+   "size": 12755,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 30,
+    "pos_y": 236
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/26-09-komandirskie-minute-hand.png"
+  },
+  {
+   "id": "asset_46591d94fcb3412aa24508a09f27826a",
+   "name": "09_Komandirskie-second-hand",
+   "width": 54,
+   "height": 314,
+   "format": "PNG",
+   "size": 6694,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 27,
+    "pos_y": 239,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/27-09-komandirskie-second-hand.png"
+  }
+ ],
+ "fonts": []
+}
