@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T06:21:05.804Z",
+ "updatedAt": "2026-11-29T06:22:32.990Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -143,6 +143,24 @@
    "thumbnail": "components/icons/puls/preview.png",
    "package": "components/icons/puls/component.json",
    "updatedAt": "2026-11-29T06:21:05.804Z"
+  },
+  {
+   "id": "fonarik",
+   "name": "фонарик",
+   "category": "icons",
+   "description": "иконка фонарика",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "коричневый"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/icons/fonarik/preview.png",
+   "package": "components/icons/fonarik/component.json",
+   "updatedAt": "2026-11-29T06:22:32.990Z"
   }
  ]
 }
