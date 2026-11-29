@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T06:45:13.623Z",
+ "updatedAt": "2026-11-29T07:14:19.181Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -251,6 +251,24 @@
    "thumbnail": "components/hands/strelki-hamilton/preview.png",
    "package": "components/hands/strelki-hamilton/component.json",
    "updatedAt": "2026-11-29T06:45:13.623Z"
+  },
+  {
+   "id": "strelki",
+   "name": "стрелки",
+   "category": "hands",
+   "description": "черно белые стрелки и секундная красная",
+   "author": "Progermadi",
+   "version": "1",
+   "tags": [
+    "черно белые"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/hands/strelki/preview.png",
+   "package": "components/hands/strelki/component.json",
+   "updatedAt": "2026-11-29T07:14:19.181Z"
   }
  ]
 }
