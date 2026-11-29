@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T07:29:18.135Z",
+ "updatedAt": "2026-11-29T12:31:38.355Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -269,6 +269,24 @@
    "thumbnail": "components/hands/strelki/preview.png",
    "package": "components/hands/strelki/component.json",
    "updatedAt": "2026-11-29T07:14:19.181Z"
+  },
+  {
+   "id": "nabor-9-strelok",
+   "name": "Набор 9 стрелок",
+   "category": "hands",
+   "description": "Набор из 9 стрелок",
+   "author": "Progermadi",
+   "version": "1",
+   "tags": [
+    "набор"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/hands/nabor-9-strelok/preview.png",
+   "package": "components/hands/nabor-9-strelok/component.json",
+   "updatedAt": "2026-11-29T12:31:38.355Z"
   }
  ]
 }
