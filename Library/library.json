@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T06:40:51.877Z",
+ "updatedAt": "2026-11-29T06:45:13.623Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -233,6 +233,24 @@
    "thumbnail": "components/hands/belye-strelki/preview.png",
    "package": "components/hands/belye-strelki/component.json",
    "updatedAt": "2026-11-29T06:40:51.877Z"
+  },
+  {
+   "id": "strelki-hamilton",
+   "name": "стрелки хамильтон",
+   "category": "hands",
+   "description": "злотистые стрелки с циферблата хамильтон",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "золотистые металл"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/hands/strelki-hamilton/preview.png",
+   "package": "components/hands/strelki-hamilton/component.json",
+   "updatedAt": "2026-11-29T06:45:13.623Z"
   }
  ]
 }
