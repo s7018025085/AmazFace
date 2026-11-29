@@ -1,0 +1,108 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "battery01",
+  "name": "battery01",
+  "category": "widgets",
+  "description": "виджет батареи",
+  "tags": [
+   "коричневый"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T06:15:38.454Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "image_set_001",
+   "defId": "image_set",
+   "name": "Набор картинок по значению",
+   "x": 258,
+   "y": 389,
+   "w": 50,
+   "h": 50,
+   "props": {
+    "data_source": "BATTERY",
+    "value_min": 0,
+    "value_max": 100,
+    "preview_percent": 80,
+    "mode": "FLOOR",
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "frames": [
+     "asset_3c51fac993144229bde0ed5a457db8a5",
+     "asset_ec1596a0e8634c25a678a767480cb66a",
+     "asset_ca74236b0b7a407e817d68ece93b291f",
+     "asset_3fb8d76dc14e4d2aaaad109979e532e0",
+     "asset_d5d66c00b0fc4225802a2c74d5dde766"
+    ]
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_3c51fac993144229bde0ed5a457db8a5",
+   "name": "battery_20_red",
+   "width": 512,
+   "height": 512,
+   "format": "PNG",
+   "size": 202256,
+   "file": "assets/01-battery-20-red.png"
+  },
+  {
+   "id": "asset_ec1596a0e8634c25a678a767480cb66a",
+   "name": "battery_40_orange",
+   "width": 512,
+   "height": 512,
+   "format": "PNG",
+   "size": 205799,
+   "file": "assets/02-battery-40-orange.png"
+  },
+  {
+   "id": "asset_ca74236b0b7a407e817d68ece93b291f",
+   "name": "battery_60_yellow",
+   "width": 512,
+   "height": 512,
+   "format": "PNG",
+   "size": 204904,
+   "file": "assets/03-battery-60-yellow.png"
+  },
+  {
+   "id": "asset_3fb8d76dc14e4d2aaaad109979e532e0",
+   "name": "battery_80_lime",
+   "width": 512,
+   "height": 512,
+   "format": "PNG",
+   "size": 210158,
+   "file": "assets/04-battery-80-lime.png"
+  },
+  {
+   "id": "asset_d5d66c00b0fc4225802a2c74d5dde766",
+   "name": "battery_100_green",
+   "width": 512,
+   "height": 512,
+   "format": "PNG",
+   "size": 209351,
+   "file": "assets/05-battery-100-green.png"
+  }
+ ],
+ "fonts": []
+}
