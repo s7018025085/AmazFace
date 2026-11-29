@@ -1,0 +1,194 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "belye-strelki",
+  "name": "белые стрелки",
+  "category": "hands",
+  "description": "белые металлические стрелки с красной секундной стрелкой",
+  "tags": [
+   "белые красные"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T06:40:23.386Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_hour_001",
+   "defId": "time_pointer_hour",
+   "name": "Часовая стрелка · Минималистичные стрелки часов на оливковом фоне-hour-hand",
+   "x": 207,
+   "y": 54,
+   "w": 66,
+   "h": 236,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 33,
+    "pos_y": 186,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_120",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  },
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_minute_002",
+   "defId": "time_pointer_minute",
+   "name": "Минутная стрелка · Минималистичные стрелки часов на оливковом фоне-minute-hand",
+   "x": 210,
+   "y": 15,
+   "w": 60,
+   "h": 280,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 30,
+    "pos_y": 225,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_448",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  },
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_second_001",
+   "defId": "time_pointer_second",
+   "name": "Секундная стрелка · Минималистичные стрелки часов на оливковом фоне-second-hand",
+   "x": 210,
+   "y": -1,
+   "w": 60,
+   "h": 316,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 30,
+    "pos_y": 241,
+    "motion": "SMOOTH",
+    "smooth_fps": 20,
+    "smooth_step_deg": 0,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_395",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_120",
+   "name": "Минималистичные стрелки часов на оливковом фоне-hour-hand",
+   "width": 66,
+   "height": 236,
+   "format": "PNG",
+   "size": 12031,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 33,
+    "pos_y": 186
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/01-minimalistichnye-strelki-chasov-na-olivkovom-fon.png"
+  },
+  {
+   "id": "asset_395",
+   "name": "Минималистичные стрелки часов на оливковом фоне-second-hand",
+   "width": 60,
+   "height": 316,
+   "format": "PNG",
+   "size": 6297,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 30,
+    "pos_y": 241,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/02-minimalistichnye-strelki-chasov-na-olivkovom-fon.png"
+  },
+  {
+   "id": "asset_448",
+   "name": "Минималистичные стрелки часов на оливковом фоне-minute-hand",
+   "width": 60,
+   "height": 280,
+   "format": "PNG",
+   "size": 8730,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 30,
+    "pos_y": 225
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/03-minimalistichnye-strelki-chasov-na-olivkovom-fon.png"
+  }
+ ],
+ "fonts": []
+}
