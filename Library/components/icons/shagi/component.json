@@ -1,0 +1,61 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "shagi",
+  "name": "шаги",
+  "category": "icons",
+  "description": "иконка шаги",
+  "tags": [
+   "коричневая"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T06:19:23.877Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "image_001",
+   "defId": "image",
+   "name": "Изображение",
+   "x": 169,
+   "y": 387,
+   "w": 50,
+   "h": 50,
+   "props": {
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "src": "asset_ed35fbe5e9b0483ea94888561328a846"
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_ed35fbe5e9b0483ea94888561328a846",
+   "name": "01_steps",
+   "width": 512,
+   "height": 512,
+   "format": "PNG",
+   "size": 242294,
+   "file": "assets/01-01-steps.png"
+  }
+ ],
+ "fonts": []
+}
