@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T06:36:33.440Z",
+ "updatedAt": "2026-11-29T06:40:51.877Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -215,6 +215,24 @@
    "thumbnail": "components/weekdays/dni-nedeli/preview.png",
    "package": "components/weekdays/dni-nedeli/component.json",
    "updatedAt": "2026-11-29T06:36:33.440Z"
+  },
+  {
+   "id": "belye-strelki",
+   "name": "белые стрелки",
+   "category": "hands",
+   "description": "белые металлические стрелки с красной секундной стрелкой",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "белые красные"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/hands/belye-strelki/preview.png",
+   "package": "components/hands/belye-strelki/component.json",
+   "updatedAt": "2026-11-29T06:40:51.877Z"
   }
  ]
 }
