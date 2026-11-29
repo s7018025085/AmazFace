@@ -1,0 +1,35 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "contra-arcade-digits",
+  "name": "Contra_Arcade_Digits",
+  "category": "fonts",
+  "kind": "fonts",
+  "description": "Цифровой шрифт из циферблата Contra",
+  "tags": [],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T05:47:53.137Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "any",
+  "apiLevel": "3.0"
+ },
+ "components": [],
+ "groups": [],
+ "assets": [],
+ "fonts": [
+  {
+   "id": "font_ec2c826a01914bd1ba2d3db5899c8702",
+   "name": "Contra_Arcade_Digits",
+   "filename": "Contra_Arcade_Digits.ttf",
+   "ext": ".ttf",
+   "size": 3868,
+   "cssFamily": "ProjectFont_font_ec2c826a01914bd1ba2d3db5899c8702",
+   "file": "assets/01-contra-arcade-digits.ttf"
+  }
+ ]
+}
