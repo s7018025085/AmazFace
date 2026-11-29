@@ -1,0 +1,37 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "pimact",
+  "name": "pimact",
+  "category": "fonts",
+  "kind": "fonts",
+  "description": "высокий шрифт",
+  "tags": [
+   "высокий узкий"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T06:00:04.112Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "any",
+  "apiLevel": "3.0"
+ },
+ "components": [],
+ "groups": [],
+ "assets": [],
+ "fonts": [
+  {
+   "id": "font_92642131dd0043be802882fc45aedf89",
+   "name": "impact2",
+   "filename": "impact2.ttf",
+   "ext": ".ttf",
+   "size": 135848,
+   "cssFamily": "ProjectFont_font_92642131dd0043be802882fc45aedf89",
+   "file": "assets/01-impact2.ttf"
+  }
+ ]
+}
