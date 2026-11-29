@@ -5,15 +5,15 @@
   "id": "d355m",
   "name": "D355M",
   "category": "hands",
-  "description": "строгие белые стрелки секундная красная",
+  "description": "строгие белые стрелки с красной секундной стрелкой",
   "tags": [
-   "белые"
+   "строгие белые"
   ],
   "author": "ProgerMadi",
   "preview": null,
   "interactivePreview": null,
-  "createdAt": "2026-11-29T06:28:54.562Z",
-  "version": "1"
+  "createdAt": "2026-11-29T06:34:06.081Z",
+  "version": "2"
  },
  "compatibility": {
   "device": "amazfit_balance_2",
