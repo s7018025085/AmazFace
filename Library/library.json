@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T06:22:32.990Z",
+ "updatedAt": "2026-11-29T06:22:52.838Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -161,6 +161,24 @@
    "thumbnail": "components/icons/fonarik/preview.png",
    "package": "components/icons/fonarik/component.json",
    "updatedAt": "2026-11-29T06:22:32.990Z"
+  },
+  {
+   "id": "nastroyki",
+   "name": "настройки",
+   "category": "icons",
+   "description": "иконка настройки",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "коричневый"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/icons/nastroyki/preview.png",
+   "package": "components/icons/nastroyki/component.json",
+   "updatedAt": "2026-11-29T06:22:52.838Z"
   }
  ]
 }
