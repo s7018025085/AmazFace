@@ -1,0 +1,79 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "fonarik",
+  "name": "фонарик",
+  "category": "icons",
+  "description": "иконка фонарика",
+  "tags": [
+   "коричневый"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T06:21:43.879Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "image_004",
+   "defId": "image",
+   "name": "Изображение",
+   "x": 334,
+   "y": 402,
+   "w": 50,
+   "h": 50,
+   "props": {
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "src": "asset_70c438a9905546f18a0750cce3bb4304"
+   },
+   "tapZones": [
+    {
+     "id": "tap_001",
+     "name": "Тап-зона 1",
+     "x": 0,
+     "y": 0,
+     "w": 80,
+     "h": 60,
+     "visible": true,
+     "locked": false,
+     "props": {
+      "tap_action": "FLASHLIGHT",
+      "tap_metric": "STATUS",
+      "tap_app_id": 0,
+      "tap_app_url": "pages/index",
+      "tap_flash_bright": true
+     }
+    }
+   ]
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_70c438a9905546f18a0750cce3bb4304",
+   "name": "08_flashlight",
+   "width": 512,
+   "height": 512,
+   "format": "PNG",
+   "size": 161012,
+   "file": "assets/01-08-flashlight.png"
+  }
+ ],
+ "fonts": []
+}
