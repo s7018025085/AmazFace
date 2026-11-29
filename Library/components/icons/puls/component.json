@@ -1,0 +1,79 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "puls",
+  "name": "пульс",
+  "category": "icons",
+  "description": "иконка пульс",
+  "tags": [
+   "коричневая"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T06:19:53.530Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "image_003",
+   "defId": "image",
+   "name": "Изображение",
+   "x": 348,
+   "y": 311,
+   "w": 60,
+   "h": 60,
+   "props": {
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "src": "asset_8188ec1cd8a843faa08e3e71ceb1a69c"
+   },
+   "tapZones": [
+    {
+     "id": "tap_001",
+     "name": "Тап-зона 1",
+     "x": 0,
+     "y": 0,
+     "w": 70,
+     "h": 80,
+     "visible": true,
+     "locked": false,
+     "props": {
+      "tap_action": "METRIC",
+      "tap_metric": "HR",
+      "tap_app_id": 0,
+      "tap_app_url": "pages/index",
+      "tap_flash_bright": true
+     }
+    }
+   ]
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_8188ec1cd8a843faa08e3e71ceb1a69c",
+   "name": "02_heart_rate",
+   "width": 512,
+   "height": 512,
+   "format": "PNG",
+   "size": 210366,
+   "file": "assets/01-02-heart-rate.png"
+  }
+ ],
+ "fonts": []
+}
