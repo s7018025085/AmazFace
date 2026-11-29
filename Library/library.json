@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T06:11:56.750Z",
+ "updatedAt": "2026-11-29T06:16:39.530Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -89,6 +89,24 @@
    "thumbnail": "components/weather/expidition/preview.png",
    "package": "components/weather/expidition/component.json",
    "updatedAt": "2026-11-29T06:11:56.750Z"
+  },
+  {
+   "id": "battery01",
+   "name": "battery01",
+   "category": "widgets",
+   "description": "виджет батареи",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "коричневый"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/widgets/battery01/preview.png",
+   "package": "components/widgets/battery01/component.json",
+   "updatedAt": "2026-11-29T06:16:39.530Z"
   }
  ]
 }
