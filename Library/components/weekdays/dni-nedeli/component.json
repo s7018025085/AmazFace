@@ -1,0 +1,75 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "dni-nedeli",
+  "name": "дни недели",
+  "category": "weekdays",
+  "description": "дни недели с индикатором подчеркивание",
+  "tags": [
+   "строгие"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T06:35:32.219Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "weekday_strip_001",
+   "defId": "weekday_strip",
+   "name": "Неделя (7 дней)",
+   "x": 258,
+   "y": 223,
+   "w": 180,
+   "h": 40,
+   "props": {
+    "layout": "LINE",
+    "arc_depth": 24,
+    "week_start": "MONDAY",
+    "weekday_locale": "RU",
+    "weekday_format": "EEE",
+    "text_size": 15,
+    "text_color": "#000000",
+    "container_style": "NONE",
+    "container_color": "#000000",
+    "container_border_color": "#ffffff",
+    "container_alpha": 100,
+    "container_radius": 8,
+    "container_line_width": 2,
+    "marker_style": "UNDERLINE",
+    "active_text_color": "#e50134",
+    "marker_color": "#e50134",
+    "marker_alpha": 100,
+    "marker_border_color": "#ffffff",
+    "marker_pad_x": 4,
+    "marker_pad_y": 3,
+    "marker_width": 0,
+    "marker_height": 0,
+    "marker_radius": 8,
+    "marker_line_width": 2,
+    "marker_dot_size": 8,
+    "preview_weekday": "AUTO",
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [],
+ "fonts": []
+}
