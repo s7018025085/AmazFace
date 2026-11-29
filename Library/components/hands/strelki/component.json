@@ -1,0 +1,194 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "strelki",
+  "name": "стрелки",
+  "category": "hands",
+  "description": "черно белые стрелки и секундная красная",
+  "tags": [
+   "черно белые"
+  ],
+  "author": "Progermadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T07:13:34.908Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_hour_001",
+   "defId": "time_pointer_hour",
+   "name": "Часовая стрелка · Винтажный циферблат и стрелки часов-hour-hand",
+   "x": 207,
+   "y": 56,
+   "w": 66,
+   "h": 234,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 33,
+    "pos_y": 184,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_148",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  },
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_minute_001",
+   "defId": "time_pointer_minute",
+   "name": "Минутная стрелка · Винтажный циферблат и стрелки часов-minute-hand",
+   "x": 203,
+   "y": 34,
+   "w": 74,
+   "h": 261,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 37,
+    "pos_y": 206,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_178",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  },
+  {
+   "visible": true,
+   "locked": false,
+   "id": "time_pointer_second_001",
+   "defId": "time_pointer_second",
+   "name": "Секундная стрелка · Винтажный циферблат и стрелки часов-second-hand",
+   "x": 208,
+   "y": 11,
+   "w": 64,
+   "h": 308,
+   "props": {
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 32,
+    "pos_y": 229,
+    "motion": "SMOOTH",
+    "smooth_fps": 30,
+    "smooth_step_deg": 0,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "path": "asset_839",
+    "alpha": 100,
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_839",
+   "name": "Винтажный циферблат и стрелки часов-second-hand",
+   "width": 64,
+   "height": 308,
+   "format": "PNG",
+   "size": 6111,
+   "arrow": {
+    "type": "second",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 32,
+    "pos_y": 229,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 9,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/01-vintazhnyy-ciferblat-i-strelki-chasov-second-han.png"
+  },
+  {
+   "id": "asset_178",
+   "name": "Винтажный циферблат и стрелки часов-minute-hand",
+   "width": 74,
+   "height": 261,
+   "format": "PNG",
+   "size": 9649,
+   "arrow": {
+    "type": "minute",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 37,
+    "pos_y": 206
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 13,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/02-vintazhnyy-ciferblat-i-strelki-chasov-minute-han.png"
+  },
+  {
+   "id": "asset_148",
+   "name": "Винтажный циферблат и стрелки часов-hour-hand",
+   "width": 66,
+   "height": 234,
+   "format": "PNG",
+   "size": 12004,
+   "arrow": {
+    "type": "hour",
+    "center_x": 240,
+    "center_y": 240,
+    "pos_x": 33,
+    "pos_y": 184
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/03-vintazhnyy-ciferblat-i-strelki-chasov-hour-hand.png"
+  }
+ ],
+ "fonts": []
+}
