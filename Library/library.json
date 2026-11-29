@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T05:59:09.240Z",
+ "updatedAt": "2026-11-29T06:00:27.558Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -53,6 +53,24 @@
    "thumbnail": "components/fonts/muhor/preview.png",
    "package": "components/fonts/muhor/component.json",
    "updatedAt": "2026-11-29T05:59:09.240Z"
+  },
+  {
+   "id": "pimact",
+   "name": "pimact",
+   "category": "fonts",
+   "description": "высокий шрифт",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "высокий узкий"
+   ],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/pimact/preview.png",
+   "package": "components/fonts/pimact/component.json",
+   "updatedAt": "2026-11-29T06:00:27.558Z"
   }
  ]
 }
