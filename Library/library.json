@@ -1,5 +1,22 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T05:34:21.915Z",
- "components": []
+ "updatedAt": "2026-11-29T05:36:52.674Z",
+ "components": [
+  {
+   "id": "zaryad-batarei",
+   "name": "заряд батареи",
+   "category": "batteries",
+   "description": "заряд батареи без суффиксов",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/batteries/zaryad-batarei/preview.png",
+   "package": "components/batteries/zaryad-batarei/component.json",
+   "updatedAt": "2026-11-29T05:36:52.674Z"
+  }
+ ]
 }
