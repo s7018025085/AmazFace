@@ -1,0 +1,117 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "vidzhet-batarei",
+  "name": "Виджет батареи",
+  "category": "widgets",
+  "description": "Виджет батареи",
+  "tags": [
+   "красный"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-12-06T17:59:37.245Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "id": "image_set_001",
+   "defId": "image_set",
+   "name": "Набор картинок по значению",
+   "x": 76,
+   "y": 375,
+   "w": 120,
+   "h": 40,
+   "visible": true,
+   "locked": false,
+   "props": {
+    "data_source": "BATTERY",
+    "value_min": 0,
+    "value_max": 0,
+    "preview_percent": 18,
+    "mode": "FLOOR",
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "frames": [
+     "asset_b4863c0178a44c8aafe66b7d7d70c6b9",
+     "asset_d3ea114f61f04e57ad7b3f82c034a747",
+     "asset_b881e8593eb94378a06dd73d6a049bd3",
+     "asset_3864402f952b452ab58279ce5301312c",
+     "asset_c4c39357ab4c4ef7b1727ad2672ae28f",
+     "asset_011373a775624b26bcc24cb273a28629"
+    ]
+   }
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_b4863c0178a44c8aafe66b7d7d70c6b9",
+   "name": "Сетка глянцевых индикаторов заряда-edited",
+   "width": 476,
+   "height": 186,
+   "format": "PNG",
+   "size": 101407,
+   "file": "assets/01-setka-glyancevyh-indikatorov-zaryada-edited.png"
+  },
+  {
+   "id": "asset_d3ea114f61f04e57ad7b3f82c034a747",
+   "name": "Сетка глянцевых индикаторов заряда-edited",
+   "width": 480,
+   "height": 168,
+   "format": "PNG",
+   "size": 103698,
+   "file": "assets/02-setka-glyancevyh-indikatorov-zaryada-edited.png"
+  },
+  {
+   "id": "asset_b881e8593eb94378a06dd73d6a049bd3",
+   "name": "Сетка глянцевых индикаторов заряда-edited",
+   "width": 452,
+   "height": 156,
+   "format": "PNG",
+   "size": 104052,
+   "file": "assets/03-setka-glyancevyh-indikatorov-zaryada-edited.png"
+  },
+  {
+   "id": "asset_3864402f952b452ab58279ce5301312c",
+   "name": "Сетка глянцевых индикаторов заряда-edited",
+   "width": 458,
+   "height": 150,
+   "format": "PNG",
+   "size": 105510,
+   "file": "assets/04-setka-glyancevyh-indikatorov-zaryada-edited.png"
+  },
+  {
+   "id": "asset_c4c39357ab4c4ef7b1727ad2672ae28f",
+   "name": "Сетка глянцевых индикаторов заряда-edited",
+   "width": 466,
+   "height": 166,
+   "format": "PNG",
+   "size": 106869,
+   "file": "assets/05-setka-glyancevyh-indikatorov-zaryada-edited.png"
+  },
+  {
+   "id": "asset_011373a775624b26bcc24cb273a28629",
+   "name": "Сетка глянцевых индикаторов заряда-edited",
+   "width": 472,
+   "height": 170,
+   "format": "PNG",
+   "size": 107602,
+   "file": "assets/06-setka-glyancevyh-indikatorov-zaryada-edited.png"
+  }
+ ],
+ "fonts": []
+}
