@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-11-29T12:31:38.355Z",
+ "updatedAt": "2026-12-06T18:09:54.911Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -287,6 +287,24 @@
    "thumbnail": "components/hands/nabor-9-strelok/preview.png",
    "package": "components/hands/nabor-9-strelok/component.json",
    "updatedAt": "2026-11-29T12:31:38.355Z"
+  },
+  {
+   "id": "vidzhet-batarei",
+   "name": "Виджет батареи",
+   "category": "widgets",
+   "description": "Виджет батареи",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "красный"
+   ],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/widgets/vidzhet-batarei/preview.png",
+   "package": "components/widgets/vidzhet-batarei/component.json",
+   "updatedAt": "2026-12-06T18:09:54.911Z"
   }
  ]
 }
