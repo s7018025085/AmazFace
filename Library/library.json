@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-06T18:09:54.911Z",
+ "updatedAt": "2026-12-06T18:57:12.922Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -305,6 +305,22 @@
    "thumbnail": "components/widgets/vidzhet-batarei/preview.png",
    "package": "components/widgets/vidzhet-batarei/component.json",
    "updatedAt": "2026-12-06T18:09:54.911Z"
+  },
+  {
+   "id": "pogoda",
+   "name": "погода",
+   "category": "weather",
+   "description": "",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/weather/pogoda/preview.png",
+   "package": "components/weather/pogoda/component.json",
+   "updatedAt": "2026-12-06T18:57:12.922Z"
   }
  ]
 }
