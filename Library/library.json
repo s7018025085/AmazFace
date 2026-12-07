@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-07T16:37:47.552Z",
+ "updatedAt": "2026-12-07T16:59:06.561Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -353,6 +353,22 @@
    "thumbnail": "components/hands/strilki/preview.png",
    "package": "components/hands/strilki/component.json",
    "updatedAt": "2026-12-07T16:37:47.552Z"
+  },
+  {
+   "id": "komplekt-na-plashke",
+   "name": "Комплект на плашке",
+   "category": "groups",
+   "description": "",
+   "author": "Progermadi",
+   "version": "1",
+   "tags": [],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/groups/komplekt-na-plashke/preview.png",
+   "package": "components/groups/komplekt-na-plashke/component.json",
+   "updatedAt": "2026-12-07T16:59:06.561Z"
   }
  ]
 }
