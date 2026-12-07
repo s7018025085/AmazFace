@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-07T15:53:16.350Z",
+ "updatedAt": "2026-12-07T16:37:47.552Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -337,6 +337,22 @@
    "thumbnail": "components/groups/konteyner-vidzhetov/preview.png",
    "package": "components/groups/konteyner-vidzhetov/component.json",
    "updatedAt": "2026-12-07T15:53:16.350Z"
+  },
+  {
+   "id": "strilki",
+   "name": "Стрилки",
+   "category": "hands",
+   "description": "Авиаторы",
+   "author": "Progermadi",
+   "version": "1",
+   "tags": [],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/hands/strilki/preview.png",
+   "package": "components/hands/strilki/component.json",
+   "updatedAt": "2026-12-07T16:37:47.552Z"
   }
  ]
 }
