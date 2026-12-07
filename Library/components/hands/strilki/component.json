@@ -1,0 +1,189 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "strilki",
+  "name": "Стрилки",
+  "category": "hands",
+  "description": "Авиаторы",
+  "tags": [],
+  "author": "Progermadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-12-07T16:37:31.234Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "id": "time_pointer_hour_001",
+   "defId": "time_pointer_hour",
+   "name": "Часовая стрелка · Винтажный авиационный циферблат и стрелки.webp-bg-hour-hand-hour-hand",
+   "x": 209,
+   "y": 69,
+   "w": 66,
+   "h": 220,
+   "visible": true,
+   "locked": false,
+   "props": {
+    "center_x": 242,
+    "center_y": 239,
+    "pos_x": 33,
+    "pos_y": 170,
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "path": "asset_0723f4a8bf3a49bcb02e13a9b210a17e"
+   }
+  },
+  {
+   "id": "time_pointer_minute_001",
+   "defId": "time_pointer_minute",
+   "name": "Минутная стрелка · Винтажный авиационный циферблат и стрелки.webp-bg-hour-hand-minute-hand",
+   "x": 209,
+   "y": 25,
+   "w": 64,
+   "h": 260,
+   "visible": true,
+   "locked": false,
+   "props": {
+    "center_x": 242,
+    "center_y": 237,
+    "pos_x": 33,
+    "pos_y": 212,
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "path": "asset_472540abfc0941eba9e678f1762518a7"
+   }
+  },
+  {
+   "id": "time_pointer_second_001",
+   "defId": "time_pointer_second",
+   "name": "Секундная стрелка · Винтажный авиационный циферблат и стрелки.webp-bg-second-hand",
+   "x": 213,
+   "y": -5,
+   "w": 58,
+   "h": 300,
+   "visible": true,
+   "locked": false,
+   "props": {
+    "center_x": 242,
+    "center_y": 238,
+    "pos_x": 29,
+    "pos_y": 243,
+    "alpha": 100,
+    "motion": "SMOOTH",
+    "smooth_fps": 20,
+    "smooth_step_deg": 0,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "path": "asset_7d6e04aba7d3416c830fbc98b5b72fd2"
+   }
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_0723f4a8bf3a49bcb02e13a9b210a17e",
+   "name": "Винтажный авиационный циферблат и стрелки.webp-bg-hour-hand-hour-hand",
+   "width": 66,
+   "height": 220,
+   "format": "PNG",
+   "size": 11496,
+   "arrow": {
+    "type": "hour",
+    "center_x": 242,
+    "center_y": 239,
+    "pos_x": 33,
+    "pos_y": 170
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/01-vintazhnyy-aviacionnyy-ciferblat-i-strelki-webp.png"
+  },
+  {
+   "id": "asset_472540abfc0941eba9e678f1762518a7",
+   "name": "Винтажный авиационный циферблат и стрелки.webp-bg-hour-hand-minute-hand",
+   "width": 64,
+   "height": 260,
+   "format": "PNG",
+   "size": 11371,
+   "arrow": {
+    "type": "minute",
+    "center_x": 242,
+    "center_y": 237,
+    "pos_x": 33,
+    "pos_y": 212
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/02-vintazhnyy-aviacionnyy-ciferblat-i-strelki-webp.png"
+  },
+  {
+   "id": "asset_7d6e04aba7d3416c830fbc98b5b72fd2",
+   "name": "Винтажный авиационный циферблат и стрелки.webp-bg-second-hand",
+   "width": 58,
+   "height": 300,
+   "format": "PNG",
+   "size": 8743,
+   "arrow": {
+    "type": "second",
+    "center_x": 242,
+    "center_y": 238,
+    "pos_x": 29,
+    "pos_y": 243,
+    "motion": "TICK"
+   },
+   "shadow": {
+    "enabled": true,
+    "angle": 135,
+    "distance": 6,
+    "blur": 5,
+    "spread": 0,
+    "opacity": 45,
+    "color": "#000000",
+    "rotate": true
+   },
+   "file": "assets/03-vintazhnyy-aviacionnyy-ciferblat-i-strelki-webp.png"
+  }
+ ],
+ "fonts": []
+}
