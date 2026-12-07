@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-06T18:57:12.922Z",
+ "updatedAt": "2026-12-07T15:53:16.350Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -321,6 +321,22 @@
    "thumbnail": "components/weather/pogoda/preview.png",
    "package": "components/weather/pogoda/component.json",
    "updatedAt": "2026-12-06T18:57:12.922Z"
+  },
+  {
+   "id": "konteyner-vidzhetov",
+   "name": "Контейнер виджетов",
+   "category": "groups",
+   "description": "виджеты",
+   "author": "Progermadi",
+   "version": "1",
+   "tags": [],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/groups/konteyner-vidzhetov/preview.png",
+   "package": "components/groups/konteyner-vidzhetov/component.json",
+   "updatedAt": "2026-12-07T15:53:16.350Z"
   }
  ]
 }
