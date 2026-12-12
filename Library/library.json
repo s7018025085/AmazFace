@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-12T17:50:51.038Z",
+ "updatedAt": "2026-12-12T17:51:26.803Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -388,6 +388,25 @@
    "thumbnail": "components/fonts/etude-noire-bold/preview.png",
    "package": "components/fonts/etude-noire-bold/component.json",
    "updatedAt": "2026-12-12T17:50:51.038Z"
+  },
+  {
+   "id": "jrk",
+   "name": "JRK",
+   "category": "fonts",
+   "description": "",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "кириллица",
+    "латиница"
+   ],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/jrk/preview.png",
+   "package": "components/fonts/jrk/component.json",
+   "updatedAt": "2026-12-12T17:51:26.803Z"
   }
  ]
 }
