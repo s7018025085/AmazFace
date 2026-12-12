@@ -1,0 +1,38 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "sonko-bold",
+  "name": "Sonko-Bold",
+  "category": "fonts",
+  "kind": "fonts",
+  "description": "",
+  "tags": [
+   "кириллица",
+   "латиница"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-12-12T17:49:37.068Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "any",
+  "apiLevel": "3.0"
+ },
+ "components": [],
+ "groups": [],
+ "assets": [],
+ "fonts": [
+  {
+   "id": "font_07759ff2374a410e97f0254fad9b1d6e",
+   "name": "Sonko-Bold",
+   "filename": "Sonko-Bold.ttf",
+   "ext": ".ttf",
+   "size": 32972,
+   "cssFamily": "ProjectFont_font_07759ff2374a410e97f0254fad9b1d6e",
+   "file": "assets/01-sonko-bold.ttf"
+  }
+ ]
+}
