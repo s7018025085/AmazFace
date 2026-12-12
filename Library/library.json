@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-12T17:51:26.803Z",
+ "updatedAt": "2026-12-12T17:51:59.105Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -407,6 +407,25 @@
    "thumbnail": "components/fonts/jrk/preview.png",
    "package": "components/fonts/jrk/component.json",
    "updatedAt": "2026-12-12T17:51:26.803Z"
+  },
+  {
+   "id": "sonko-bold",
+   "name": "Sonko-Bold",
+   "category": "fonts",
+   "description": "",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "кириллица",
+    "латиница"
+   ],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/sonko-bold/preview.png",
+   "package": "components/fonts/sonko-bold/component.json",
+   "updatedAt": "2026-12-12T17:51:59.105Z"
   }
  ]
 }
