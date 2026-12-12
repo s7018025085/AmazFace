@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-07T16:59:06.561Z",
+ "updatedAt": "2026-12-12T17:50:51.038Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -369,6 +369,25 @@
    "thumbnail": "components/groups/komplekt-na-plashke/preview.png",
    "package": "components/groups/komplekt-na-plashke/component.json",
    "updatedAt": "2026-12-07T16:59:06.561Z"
+  },
+  {
+   "id": "etude-noire-bold",
+   "name": "Etude-Noire-Bold",
+   "category": "fonts",
+   "description": "",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "кириллица",
+    "латиница"
+   ],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/etude-noire-bold/preview.png",
+   "package": "components/fonts/etude-noire-bold/component.json",
+   "updatedAt": "2026-12-12T17:50:51.038Z"
   }
  ]
 }
