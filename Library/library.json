@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-12T17:51:59.105Z",
+ "updatedAt": "2026-12-12T17:52:39.731Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -426,6 +426,25 @@
    "thumbnail": "components/fonts/sonko-bold/preview.png",
    "package": "components/fonts/sonko-bold/component.json",
    "updatedAt": "2026-12-12T17:51:59.105Z"
+  },
+  {
+   "id": "southghetto",
+   "name": "SOUTHGHETTO",
+   "category": "fonts",
+   "description": "",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "кириллица",
+    "латиница"
+   ],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/southghetto/preview.png",
+   "package": "components/fonts/southghetto/component.json",
+   "updatedAt": "2026-12-12T17:52:39.731Z"
   }
  ]
 }
