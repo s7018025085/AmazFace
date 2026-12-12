@@ -1,0 +1,38 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "st-kosmolet-modernism",
+  "name": "ST-Kosmolet-Modernism",
+  "category": "fonts",
+  "kind": "fonts",
+  "description": "",
+  "tags": [
+   "кириллица частично"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-12-12T17:50:08.970Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "any",
+  "apiLevel": "3.0"
+ },
+ "components": [],
+ "groups": [],
+ "assets": [],
+ "fonts": [
+  {
+   "id": "font_2061927bf39f41c2b46d4f14c31cad2f",
+   "name": "ST-Kosmolet-Modernism",
+   "filename": "ST-Kosmolet-Modernism.ttf",
+   "ext": ".ttf",
+   "size": 22164,
+   "cssFamily": "ProjectFont_font_2061927bf39f41c2b46d4f14c31cad2f",
+   "convertedFrom": "otf",
+   "file": "assets/01-st-kosmolet-modernism.ttf"
+  }
+ ]
+}
