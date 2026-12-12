@@ -1,0 +1,38 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "st-africa",
+  "name": "ST-Africa",
+  "category": "fonts",
+  "kind": "fonts",
+  "description": "",
+  "tags": [
+   "кириллица частично"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-12-12T17:49:55.914Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "any",
+  "apiLevel": "3.0"
+ },
+ "components": [],
+ "groups": [],
+ "assets": [],
+ "fonts": [
+  {
+   "id": "font_dbdb4bf2aa454cc9b23326011b90dea3",
+   "name": "ST-Africa",
+   "filename": "ST-Africa.ttf",
+   "ext": ".ttf",
+   "size": 20168,
+   "cssFamily": "ProjectFont_font_dbdb4bf2aa454cc9b23326011b90dea3",
+   "convertedFrom": "otf",
+   "file": "assets/01-st-africa.ttf"
+  }
+ ]
+}
