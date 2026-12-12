@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-12T17:53:07.935Z",
+ "updatedAt": "2026-12-12T17:53:57.231Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -463,6 +463,24 @@
    "thumbnail": "components/fonts/st-africa/preview.png",
    "package": "components/fonts/st-africa/component.json",
    "updatedAt": "2026-12-12T17:53:07.935Z"
+  },
+  {
+   "id": "st-kosmolet-modernism",
+   "name": "ST-Kosmolet-Modernism",
+   "category": "fonts",
+   "description": "",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "кириллица частично"
+   ],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/st-kosmolet-modernism/preview.png",
+   "package": "components/fonts/st-kosmolet-modernism/component.json",
+   "updatedAt": "2026-12-12T17:53:57.231Z"
   }
  ]
 }
