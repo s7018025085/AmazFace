@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-12T17:52:39.731Z",
+ "updatedAt": "2026-12-12T17:53:07.935Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -445,6 +445,24 @@
    "thumbnail": "components/fonts/southghetto/preview.png",
    "package": "components/fonts/southghetto/component.json",
    "updatedAt": "2026-12-12T17:52:39.731Z"
+  },
+  {
+   "id": "st-africa",
+   "name": "ST-Africa",
+   "category": "fonts",
+   "description": "",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "кириллица частично"
+   ],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/st-africa/preview.png",
+   "package": "components/fonts/st-africa/component.json",
+   "updatedAt": "2026-12-12T17:53:07.935Z"
   }
  ]
 }
