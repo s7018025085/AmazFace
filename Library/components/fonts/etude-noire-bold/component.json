@@ -1,0 +1,48 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "etude-noire-bold",
+  "name": "Etude-Noire-Bold",
+  "category": "fonts",
+  "kind": "fonts",
+  "description": "",
+  "tags": [
+   "кириллица",
+   "латиница"
+  ],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-12-12T17:49:17.927Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "any",
+  "apiLevel": "3.0"
+ },
+ "components": [],
+ "groups": [],
+ "assets": [],
+ "fonts": [
+  {
+   "id": "font_f449f2626e324c25acda9f9f3ac1d895",
+   "name": "Etude-Noire-Bold",
+   "filename": "Etude-Noire-Bold.ttf",
+   "ext": ".ttf",
+   "size": 67288,
+   "cssFamily": "ProjectFont_font_f449f2626e324c25acda9f9f3ac1d895",
+   "file": "assets/01-etude-noire-bold.ttf"
+  },
+  {
+   "id": "font_2061927bf39f41c2b46d4f14c31cad2f",
+   "name": "ST-Kosmolet-Modernism",
+   "filename": "ST-Kosmolet-Modernism.ttf",
+   "ext": ".ttf",
+   "size": 22164,
+   "cssFamily": "ProjectFont_font_2061927bf39f41c2b46d4f14c31cad2f",
+   "convertedFrom": "otf",
+   "file": "assets/02-st-kosmolet-modernism.ttf"
+  }
+ ]
+}
