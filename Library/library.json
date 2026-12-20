@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-20T17:05:19.150Z",
+ "updatedAt": "2026-12-20T17:06:58.285Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -497,6 +497,22 @@
    "thumbnail": "components/arcs/duga1/preview.png",
    "package": "components/arcs/duga1/component.json",
    "updatedAt": "2026-12-20T17:05:19.150Z"
+  },
+  {
+   "id": "chasy-konturom",
+   "name": "Часы контуром",
+   "category": "time",
+   "description": "Часы контуром",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/time/chasy-konturom/preview.png",
+   "package": "components/time/chasy-konturom/component.json",
+   "updatedAt": "2026-12-20T17:06:58.285Z"
   }
  ]
 }
