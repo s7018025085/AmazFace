@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-12T17:53:57.231Z",
+ "updatedAt": "2026-12-20T17:05:19.150Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -481,6 +481,22 @@
    "thumbnail": "components/fonts/st-kosmolet-modernism/preview.png",
    "package": "components/fonts/st-kosmolet-modernism/component.json",
    "updatedAt": "2026-12-12T17:53:57.231Z"
+  },
+  {
+   "id": "duga1",
+   "name": "Дуга1",
+   "category": "arcs",
+   "description": "",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [],
+   "compatibility": {
+    "device": "amazfit_balance_2",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/arcs/duga1/preview.png",
+   "package": "components/arcs/duga1/component.json",
+   "updatedAt": "2026-12-20T17:05:19.150Z"
   }
  ]
 }
