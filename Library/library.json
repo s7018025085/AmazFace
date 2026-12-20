@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-20T17:59:28.916Z",
+ "updatedAt": "2026-12-20T18:04:27.238Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -586,6 +586,25 @@
    "thumbnail": "components/fonts/nunito-extrabold/preview.png",
    "package": "components/fonts/nunito-extrabold/component.json",
    "updatedAt": "2026-12-20T17:59:28.916Z"
+  },
+  {
+   "id": "mplusrounded1c-bold",
+   "name": "MPLUSRounded1c-Bold",
+   "category": "fonts",
+   "description": "MPLUSRounded1c-Bold",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "кириллица",
+    "латиница"
+   ],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/mplusrounded1c-bold/preview.png",
+   "package": "components/fonts/mplusrounded1c-bold/component.json",
+   "updatedAt": "2026-12-20T18:04:27.238Z"
   }
  ]
 }
