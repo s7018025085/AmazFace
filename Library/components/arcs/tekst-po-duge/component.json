@@ -1,0 +1,73 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "tekst-po-duge",
+  "name": "Текст по дуге",
+  "category": "arcs",
+  "description": "Текст по дуге",
+  "tags": [],
+  "author": "ProgerMadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-12-20T17:13:47.250Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "text_005",
+   "defId": "text",
+   "name": "Текст",
+   "x": -20,
+   "y": 260,
+   "w": 540,
+   "h": 390,
+   "props": {
+    "text": "привет",
+    "data_source": "NONE",
+    "text_size": 36,
+    "scale_x": 1,
+    "scale_y": 1,
+    "fit_bounds": false,
+    "fit_min_size": 8,
+    "arc_enabled": true,
+    "arc_radius": 240,
+    "arc_bottom": true,
+    "arc_angle": 60,
+    "color": "#ffffff",
+    "align_h": "CENTER_H",
+    "align_v": "CENTER_V",
+    "text_style": "NONE",
+    "font_weight": "400",
+    "font_style": "normal",
+    "letter_spacing": 0,
+    "line_height": 1,
+    "text_alpha": 100,
+    "text_blend": 0,
+    "text_blend_color": "#000000",
+    "float_enabled": false,
+    "float_interval": "5",
+    "float_step": 6,
+    "float_margin": 12,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [],
+ "fonts": []
+}
