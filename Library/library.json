@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-20T17:14:20.095Z",
+ "updatedAt": "2026-12-20T17:53:12.744Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -529,6 +529,25 @@
    "thumbnail": "components/arcs/tekst-po-duge/preview.png",
    "package": "components/arcs/tekst-po-duge/component.json",
    "updatedAt": "2026-12-20T17:14:20.095Z"
+  },
+  {
+   "id": "manrope",
+   "name": "Manrope",
+   "category": "fonts",
+   "description": "",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "кириллица",
+    "латиница"
+   ],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/manrope/preview.png",
+   "package": "components/fonts/manrope/component.json",
+   "updatedAt": "2026-12-20T17:53:12.744Z"
   }
  ]
 }
