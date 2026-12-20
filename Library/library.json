@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "updatedAt": "2026-12-20T17:53:12.744Z",
+ "updatedAt": "2026-12-20T17:58:27.837Z",
  "components": [
   {
    "id": "zaryad-batarei",
@@ -548,6 +548,25 @@
    "thumbnail": "components/fonts/manrope/preview.png",
    "package": "components/fonts/manrope/component.json",
    "updatedAt": "2026-12-20T17:53:12.744Z"
+  },
+  {
+   "id": "nunito-variablefont-wght",
+   "name": "Nunito-VariableFont_wght",
+   "category": "fonts",
+   "description": "Nunito-VariableFont_wght",
+   "author": "ProgerMadi",
+   "version": "1",
+   "tags": [
+    "кириллица",
+    "латиница"
+   ],
+   "compatibility": {
+    "device": "any",
+    "apiLevel": "3.0"
+   },
+   "thumbnail": "components/fonts/nunito-variablefont-wght/preview.png",
+   "package": "components/fonts/nunito-variablefont-wght/component.json",
+   "updatedAt": "2026-12-20T17:58:27.837Z"
   }
  ]
 }
