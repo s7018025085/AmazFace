@@ -1,0 +1,59 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "kalorii",
+  "name": "Калории",
+  "category": "icons",
+  "description": "Калории",
+  "tags": [],
+  "author": "Progermadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-12-21T11:04:08.966Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "image_003",
+   "defId": "image",
+   "name": "Изображение",
+   "x": 225,
+   "y": 111,
+   "w": 30,
+   "h": 30,
+   "props": {
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "src": "asset_07d02b2de41448bf8dd13f816462ee69"
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_07d02b2de41448bf8dd13f816462ee69",
+   "name": "calories_96",
+   "width": 96,
+   "height": 96,
+   "format": "PNG",
+   "size": 3324,
+   "file": "assets/01-calories-96.png"
+  }
+ ],
+ "fonts": []
+}
