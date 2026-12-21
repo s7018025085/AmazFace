@@ -1,0 +1,61 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "fonarik-2",
+  "name": "фонарик",
+  "category": "icons",
+  "description": "серый фонарик",
+  "tags": [
+   "серый"
+  ],
+  "author": "Progermadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-11-29T07:28:53.303Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "image_001",
+   "defId": "image",
+   "name": "Изображение",
+   "x": 350,
+   "y": 370,
+   "w": 30,
+   "h": 30,
+   "props": {
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "src": "asset_480",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_480",
+   "name": "f09f94a6_2x",
+   "width": 32,
+   "height": 32,
+   "format": "PNG",
+   "size": 1312,
+   "file": "assets/01-f09f94a6-2x.png"
+  }
+ ],
+ "fonts": []
+}
