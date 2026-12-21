@@ -1,0 +1,59 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "puls1",
+  "name": "Пульс",
+  "category": "icons",
+  "description": "Пульс",
+  "tags": [],
+  "author": "Progermadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-12-21T11:04:35.499Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "image_002",
+   "defId": "image",
+   "name": "Изображение",
+   "x": 334,
+   "y": 116,
+   "w": 30,
+   "h": 30,
+   "props": {
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "src": "asset_e720871950c0408fab96cf704d2f3432"
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_e720871950c0408fab96cf704d2f3432",
+   "name": "heart_rate_96",
+   "width": 96,
+   "height": 96,
+   "format": "PNG",
+   "size": 3826,
+   "file": "assets/01-heart-rate-96.png"
+  }
+ ],
+ "fonts": []
+}
