@@ -1,0 +1,59 @@
+{
+ "format": "amazface-component",
+ "version": 1,
+ "component": {
+  "id": "batareya",
+  "name": "Батарея",
+  "category": "icons",
+  "description": "Батарея",
+  "tags": [],
+  "author": "Progermadi",
+  "preview": null,
+  "interactivePreview": null,
+  "createdAt": "2026-12-21T11:04:47.608Z",
+  "version": "1"
+ },
+ "compatibility": {
+  "device": "amazfit_balance_2",
+  "apiLevel": "3.0"
+ },
+ "components": [
+  {
+   "visible": true,
+   "locked": false,
+   "id": "image_004",
+   "defId": "image",
+   "name": "Изображение",
+   "x": 225,
+   "y": 400,
+   "w": 30,
+   "h": 30,
+   "props": {
+    "alpha": 100,
+    "tap_action": "NONE",
+    "tap_metric": "STATUS",
+    "tap_app_id": 0,
+    "tap_app_url": "pages/index",
+    "tap_group": "",
+    "tap_group_mode": "TOGGLE",
+    "tap_group_anim": false,
+    "tap_group_anim_ms": 300,
+    "src": "asset_0d1ef48a0df84fe9b7cdb093d9eab6ea"
+   },
+   "tapZones": []
+  }
+ ],
+ "groups": [],
+ "assets": [
+  {
+   "id": "asset_0d1ef48a0df84fe9b7cdb093d9eab6ea",
+   "name": "battery_charging_96",
+   "width": 96,
+   "height": 96,
+   "format": "PNG",
+   "size": 1501,
+   "file": "assets/01-battery-charging-96.png"
+  }
+ ],
+ "fonts": []
+}
